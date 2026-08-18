@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm install *)",
+      "PowerShell(npm run *)",
+      "WebSearch",
+      "WebFetch(domain:namu.wiki)",
+      "WebFetch(domain:yeb.dnublog.co.kr)",
+      "WebFetch(domain:www.hankyung.com)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(Get-Command *)"
+    ]
+  }
+}
